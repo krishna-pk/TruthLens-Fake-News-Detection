@@ -46,7 +46,7 @@ news_text = st.text_area(
 )
 
 
-if st.button("🔍 Check Article", type="primary"):
+if st.button(" Check Article", type="primary"):
     if news_text.strip() == "":
         st.warning("⚠️ Please enter some text to analyze.")
     else:
@@ -66,12 +66,12 @@ if st.button("🔍 Check Article", type="primary"):
 
             if prediction == 0:
                 with col1:
-                    st.error("❌ Prediction: FAKE NEWS")
+                    st.error(" Prediction: FAKE NEWS")
                 with col2:
                     st.metric("Confidence", f"{probability[0]:.2%}")
             else:
                 with col1:
-                    st.success("✅ Prediction: REAL NEWS")
+                    st.success(" Prediction: REAL NEWS")
                 with col2:
                     st.metric("Confidence", f"{probability[1]:.2%}")
 
