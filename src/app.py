@@ -3,6 +3,7 @@ import pandas as pd
 import pickle
 import re
 import string
+import os
 
 st.set_page_config(
     page_title="Fake News Detector",
@@ -22,15 +23,20 @@ def wordopt(text):
     text = re.sub('\w*\d\w*','',text)
     return text
 
-
 @st.cache_resource
 def load_model():
-    with open("model.pkl", "rb") as f:
-        log_model = pickle.load(f)
-    with open("vectorizer.pkl", "rb") as f:
-        tfidf = pickle.load(f)
-    return log_model, tfidf
+    BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
+    model_path = os.path.join(BASE_DIR, "model.pkl")
+    vectorizer_path = os.path.join(BASE_DIR, "vectorizer.pkl")
+
+    with open(model_path, "rb") as f:
+        log_model = pickle.load(f)
+
+    with open(vectorizer_path, "rb") as f:
+        tfidf = pickle.load(f)
+
+    return log_model, tfidf
 log_model, tfidf = load_model()
 
 # ---------------- UI ----------------
