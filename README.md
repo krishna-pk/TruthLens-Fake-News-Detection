@@ -109,6 +109,12 @@ Enter a news article or content when prompted
 The system will output:
 Fake News ❌
 Real News ✅
+# Interface and Result
+<img width="1661" height="807" alt="image" src="https://github.com/user-attachments/assets/099a0821-ccb3-495d-9dfa-3616adf93ec6" />
+<img width="1628" height="835" alt="image" src="https://github.com/user-attachments/assets/5b2423db-21b8-4d5a-92da-1eaf878d5c2c" />
+
+
+
 # Future Scope
 
 URL-based fake news detection,
