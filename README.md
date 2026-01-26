@@ -92,7 +92,7 @@ A machine learning classifier is trained on the extracted features.
 Prediction
 
 The trained model predicts whether the news is Fake or Real.
-# How to Run the Project on Your System
+## How to Run the Project on Your System
 Step 1: Install Python
 Ensure Python 3.7 or higher is installed.
 python --version
@@ -112,11 +112,11 @@ Fake News ❌
 Real News ✅
 # Future Scope
 
-URL-based fake news detection
-Deep learning models (LSTM, BERT)
-Multilingual news support
-Web-based or mobile interface
-Real-time news verification using APIs
+URL-based fake news detection,
+Deep learning models (LSTM, BERT),
+Multilingual news support,
+Web-based or mobile interface,
+Real-time news verification using APIs.
 
 # Notes
 model.pkl → Trained machine learning model
