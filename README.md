@@ -46,9 +46,11 @@ Dataset: Labeled dataset containing real and fake news articles
 
 5.The trained model predicts whether new input news is Real or Fake.
 # Project Structure 
+
 Fake-News-Detection/
 │
 ├── .devcontainer/
+
 │ └── devcontainer.json
 │
 ├── .ipynb_checkpoints/
