@@ -37,9 +37,13 @@ Dataset: Labeled dataset containing real and fake news articles
 # How the System Works
 
 1.The dataset containing real and fake news is loaded.
+
 2.Text data is cleaned and preprocessed (removing stopwords, punctuation, etc.).
+
 3.Feature extraction is performed using techniques like TF-IDF.
+
 4.A machine learning model is trained on the processed data.
+
 5.The trained model predicts whether new input news is Real or Fake.
 # Project Structure 
 Fake-News-Detection/
