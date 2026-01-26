@@ -132,8 +132,11 @@ python app.py
 
 Step 6: Provide Input
 Enter a news article or content when prompted
+
 The system will output:
+
 Fake News ❌
+
 Real News ✅
 
 # Interface and Result
@@ -144,15 +147,21 @@ Real News ✅
 
 # Future Scope
 
-URL-based fake news detection,
-Deep learning models (LSTM, BERT),
-Multilingual news support,
-Web-based or mobile interface,
+URL-based fake news detection
+
+Deep learning models (LSTM, BERT)
+
+Multilingual news support
+
+Web-based or mobile interface
+
 Real-time news verification using APIs.
 
 # Notes
 model.pkl → Trained machine learning model
+
 vectorizer.pkl → TF-IDF vectorizer used during training
+
 Fake_News.ipynb → Notebook used for experimentation and training
 
 # License
