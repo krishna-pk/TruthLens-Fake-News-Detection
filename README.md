@@ -54,22 +54,33 @@ Fake-News-Detection/
 │ └── devcontainer.json
 │
 ├── .ipynb_checkpoints/
+
 │ ├── Fake_News-checkpoint.ipynb
+
 │ ├── app-checkpoint.py
+
 │ └── fake-checkpoint.pdf
 │
 ├── Datasets/
+
 │ ├── Fake.csv
+
 │ └── True.csv
 │
 ├── src/
+
 │ ├── Fake_News.ipynb
+
 │ ├── app.py
+
 │ ├── fake.pdf
+
 │ ├── model.pkl
+
 │ └── vectorizer.pkl
 │
 ├── README.md
+
 └── requirements.txt
 # How the System Works
 
