@@ -41,28 +41,27 @@ Dataset: Labeled dataset containing real and fake news articles
 3.Feature extraction is performed using techniques like TF-IDF.
 4.A machine learning model is trained on the processed data.
 5.The trained model predicts whether new input news is Real or Fake.
-## Project Structure 
-
+# Project Structure 
 Fake-News-Detection/
 │
 ├── .devcontainer/
-│   └── devcontainer.json
+│ └── devcontainer.json
 │
 ├── .ipynb_checkpoints/
-│   ├── Fake_News-checkpoint.ipynb
-│   ├── app-checkpoint.py
-│   └── fake-checkpoint.pdf
+│ ├── Fake_News-checkpoint.ipynb
+│ ├── app-checkpoint.py
+│ └── fake-checkpoint.pdf
 │
 ├── Datasets/
-│   ├── Fake.csv
-│   └── True.csv
+│ ├── Fake.csv
+│ └── True.csv
 │
 ├── src/
-│   ├── Fake_News.ipynb
-│   ├── app.py
-│   ├── fake.pdf
-│   ├── model.pkl
-│   └── vectorizer.pkl
+│ ├── Fake_News.ipynb
+│ ├── app.py
+│ ├── fake.pdf
+│ ├── model.pkl
+│ └── vectorizer.pkl
 │
 ├── README.md
 └── requirements.txt
@@ -92,7 +91,7 @@ A machine learning classifier is trained on the extracted features.
 Prediction
 
 The trained model predicts whether the news is Fake or Real.
-## How to Run the Project on Your System
+# How to Run the Project on Your System
 Step 1: Install Python
 Ensure Python 3.7 or higher is installed.
 python --version
