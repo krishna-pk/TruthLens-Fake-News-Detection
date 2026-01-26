@@ -99,20 +99,26 @@ The trained model predicts whether the news is Fake or Real.
 Step 1: Install Python
 Ensure Python 3.7 or higher is installed.
 python --version
+
 Step 2: Clone the Repository
 git clone https://github.com/your-username/Fake-News-Detection.git
 cd Fake-News-Detection
+
 Step 3: Install Required Libraries
 pip install -r requirements.txt
+
 Step 4: Navigate to Source Folder
 cd src
+
 Step 5: Run the Application
 python app.py
+
 Step 6: Provide Input
 Enter a news article or content when prompted
 The system will output:
 Fake News ❌
 Real News ✅
+
 # Interface and Result
 <img width="1661" height="807" alt="image" src="https://github.com/user-attachments/assets/099a0821-ccb3-495d-9dfa-3616adf93ec6" />
 <img width="1628" height="835" alt="image" src="https://github.com/user-attachments/assets/5b2423db-21b8-4d5a-92da-1eaf878d5c2c" />
