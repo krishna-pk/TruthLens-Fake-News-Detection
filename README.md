@@ -49,10 +49,12 @@ Dataset: Labeled dataset containing real and fake news articles
 
 Fake-News-Detection/
 │
+
 ├── .devcontainer/
 
 │ └── devcontainer.json
 │
+
 ├── .ipynb_checkpoints/
 
 │ ├── Fake_News-checkpoint.ipynb
@@ -61,12 +63,14 @@ Fake-News-Detection/
 
 │ └── fake-checkpoint.pdf
 │
+
 ├── Datasets/
 
 │ ├── Fake.csv
 
 │ └── True.csv
 │
+
 ├── src/
 
 │ ├── Fake_News.ipynb
