@@ -41,7 +41,7 @@ Dataset: Labeled dataset containing real and fake news articles
 3.Feature extraction is performed using techniques like TF-IDF.
 4.A machine learning model is trained on the processed data.
 5.The trained model predicts whether new input news is Real or Fake.
-# Project Structure 
+## Project Structure 
 
 Fake-News-Detection/
 │
